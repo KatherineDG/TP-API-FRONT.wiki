@@ -37,4 +37,5 @@ Barra de Navegación para Administradores:
 
 
 **Pantallas de Administrador**
+![Captura de pantalla 2023-10-11 105703](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/4bd04fb1-b0f2-41e3-a8c3-aea0a20f1d8a)
 ![Captura de pantalla 2023-10-11 105512](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/461c4b88-267f-46ec-88be-e0ed64a40680)
