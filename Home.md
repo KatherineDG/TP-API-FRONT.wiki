@@ -24,7 +24,7 @@ Barra de Navegación para Usuarios:
 - Cerrar Sesión (**Falta**)
 
 Barra de Navegación para Administradores:
-- Edificios (se puede Eliminar, Crear y Ver sus Unidades) (_Listo_)
+- Edificios (se puede Eliminar, Editar, Crear y Ver sus Unidades) (_Listo_)
 - Reclamos (Consultar reclamos hechos por algún usuario, filtrar por estado, modificar descripción y estado) (**Falta**)
 - Personas (Crear Usuario, hacer y sacar Dueño de un edificio, hacer y sacar Inquilino de una Unidad) (**Falta**)
 
