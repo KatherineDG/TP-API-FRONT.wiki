@@ -30,7 +30,11 @@ Barra de Navegación para Administradores:
 
 ------------------------------------------------------------------------------------------------------------------
 # Pantallas
-![Captura de pantalla 2023-10-11 101854](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/587cf383-309d-420a-8a7e-5ddf458e9403)
+![Captura de pantalla 2023-10-11 105136](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/f10f3807-c68c-472f-835c-82bd609557a8)
+![Captura de pantalla 2023-10-11 105207](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/e3169a53-69f2-4d3f-9bea-7f3fd47f26c6)
+![Captura de pantalla 2023-10-11 105301](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/711ecefa-2988-411f-a492-23a1c955f840)
+![Captura de pantalla 2023-10-11 105329](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/62176548-cda9-41ba-b00a-32517430f148)
+
 
 
 
