@@ -28,5 +28,8 @@ Barra de Navegación para Administradores:
 - Reclamos (Consultar reclamos hechos por algún usuario, filtrar por estado, modificar descripción y estado) (**Falta**)
 - Personas (Crear Usuario, hacer y sacar Dueño de un edificio, hacer y sacar Inquilino de una Unidad) (**Falta**)
 
+------------------------------------------------------------------------------------------------------------------
+# Pantallas
 
+![image](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/a8e3086f-69ec-4955-bbf9-f1d3a8635b44)
 
