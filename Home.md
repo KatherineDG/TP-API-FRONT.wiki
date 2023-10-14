@@ -29,6 +29,11 @@ Barra de Navegación para Administradores:
 - Reclamos (Consultar reclamos hechos por algún usuario, filtrar por estado, modificar descripción y estado) (**Falta**)
 - Personas (Crear Usuario, hacer y sacar Dueño de un edificio, hacer y sacar Inquilino de una Unidad) (**Falta**)
 
+
+# Ver
+- Que el ingreso sea minimo y cerrado, en los componentes sobre hacer el reclamo.
+
+
 ------------------------------------------------------------------------------------------------------------------
 # Pantallas
 ![Captura de pantalla 2023-10-11 105136](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/f10f3807-c68c-472f-835c-82bd609557a8)
