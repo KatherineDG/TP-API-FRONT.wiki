@@ -30,6 +30,8 @@ Barra de Navegación para Administradores:
 - Personas (Crear Usuario, hacer y sacar Dueño de un edificio, hacer y sacar Inquilino de una Unidad) (**Falta**)
 
 
+------------------------------------------------------------------------------------------------------------------
+
 # Ver
 - Que el ingreso sea minimo y cerrado, en los componentes sobre hacer el reclamo.
 
