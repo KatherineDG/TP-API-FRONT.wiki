@@ -8,6 +8,7 @@ Welcome to the TP-API-FRONT wiki!
 - Home (lleva a '/reclamo-unidad' o '/reclamo-comun')
 - Reclamo Unidad (el controlador de reclamos hace la verificación de si el usuario puede o no hacer su reclamo)
 - Reclamo Comun (todos pueden hacer reclamo, no se ingresa nada sobre una unidad)
+- Mi Edificio (se verifica que este habilitado ya sea duenio o inquilino del edificio para ver los reclamos de su propio edificio)
 
 **Administracion**
 - Log in Administrador
@@ -20,7 +21,7 @@ Barra de Navegación para Usuarios:
 - Home (se hacen los reclamos) (_Listo_)
 - Reclamar Unidad (_Listo_)
 - Reclamar Sector Comun (_Listo_)
-- Mi edificio (si es dueño o inquilino, mostrar los reclamos de su edificio junto al estado) (**Falta**)
+- Mi edificio (si es dueño o inquilino, mostrar los reclamos de su edificio junto al estado) (_Listo_)
 - Cerrar Sesión (**Falta**)
 
 Barra de Navegación para Administradores:
@@ -34,6 +35,11 @@ Barra de Navegación para Administradores:
 ![Captura de pantalla 2023-10-11 105207](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/e3169a53-69f2-4d3f-9bea-7f3fd47f26c6)
 ![Captura de pantalla 2023-10-11 105301](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/711ecefa-2988-411f-a492-23a1c955f840)
 ![Captura de pantalla 2023-10-11 105329](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/62176548-cda9-41ba-b00a-32517430f148)
+![Captura de pantalla 2023-10-14 184804](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/4d7b66f4-3a9d-40c5-be2c-9bb178b81b6e)
+![Captura de pantalla 2023-10-14 184847](https://github.com/KatherineDG/TP-API-FRONT/assets/103223178/ecebdae6-1921-4f25-8d47-61901fd49c9f)
+
+
+
 
 
 **Pantallas de Administrador**
