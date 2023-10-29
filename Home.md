@@ -9,11 +9,13 @@ Welcome to the TP-API-FRONT wiki!
 - Reclamo Unidad (el controlador de reclamos hace la verificación de si el usuario puede o no hacer su reclamo)
 - Reclamo Comun (todos pueden hacer reclamo, no se ingresa nada sobre una unidad)
 - Mi Edificio (se verifica que este habilitado ya sea duenio o inquilino del edificio para ver los reclamos de su propio edificio)
+- Mis reclamos
 
 **Administracion**
 - Log in Administrador
 - Edificios
 - Unidades
+- 
 
 --------------------------------------------------------------------------------------------------------------
 # Navbars
@@ -22,12 +24,15 @@ Barra de Navegación para Usuarios:
 - Reclamar Unidad (_Listo_)
 - Reclamar Sector Comun (_Listo_)
 - Mi edificio (si es dueño o inquilino, mostrar los reclamos de su edificio junto al estado) (_Listo_)
+- Mis reclamos
+- Mi perfil (puede modificar sus datos)
 - Cerrar Sesión (**Falta**)
 
 Barra de Navegación para Administradores:
 - Edificios (se puede Eliminar, Editar, Crear y Ver sus Unidades) (_Listo_)
 - Reclamos (Consultar reclamos hechos por algún usuario, filtrar por estado, modificar descripción y estado) (**Falta**)
 - Personas (Crear Usuario, hacer y sacar Dueño de un edificio, hacer y sacar Inquilino de una Unidad) (**Falta**)
+
 
 
 ------------------------------------------------------------------------------------------------------------------
